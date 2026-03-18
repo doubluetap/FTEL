@@ -1,0 +1,20 @@
+Ring Buffer (RB)
+- là cấu trúc buffer sử dụng rất phổ biến trong lập trình nhúng vi điều khiển
+- Được ứng dụng rộng rãi trong các hệ thống nhúng, sử dụng trong quá trình dữ liệu không đồng bộ, hệ thống điều khiển thời gian thực khi có quá nhiều quá trình tương tác vào đối tượng 
+- hoạt động theo nguyên tắc FIFO nhưng mà khi đầy dữ liệu thì RB sẽ ghi đè lên dữ liệu cũ nhất
+- Có 2 cách thực hiện RB: 
+    + RB thực hiện trên một mảng (Array)
+    + RB thực hiện trên một danh sách liên kết (Linklist)
+VD: RB trên một Array
+    Các hàm/phương thức dùng để thao tác/ Sử dụng RB:
+        - Khởi tạo RB
+        - Thêm một phần tử vào RB
+        - Lấy một phần tử từ RB
+        - Cơ chế quay vòng khi buffer đầy, nó ghi đè lên vị trí dữ liệu cũ nhất
+    RB có các biến để thực hiện hóa việc trên: 
+        - Head: Vị trí để lấy dữ liệu ra từ buffer.
+        - Tail: Vị trí để thêm một phần tử vào buffer.
+        - Các thành phần khác: 
+            fill size (có bao nhiêu dữ liệu đã put vào buffer)
+            element size (kích thước của từng phần tử trong buffer)
+            
